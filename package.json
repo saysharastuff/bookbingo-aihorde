@@ -1,0 +1,11 @@
+{
+  "name": "bookbingo-aihorde",
+  "private": true,
+  "scripts": {
+    "test": "node tests/horde.test.cjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}

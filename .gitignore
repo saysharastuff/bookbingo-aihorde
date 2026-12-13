@@ -3,3 +3,5 @@
 .prettierignore
 .replit
 replit.nix
+node_modules/
+*.local.*

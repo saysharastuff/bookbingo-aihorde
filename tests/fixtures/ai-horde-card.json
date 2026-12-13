@@ -1,0 +1,30 @@
+{
+  "challenges": [
+    "Award Winner",
+    "Space Adventure",
+    "Animal Protagonist",
+    "Under 100 Pages",
+    "Published Before 1980",
+    "Set in Another Country",
+    "Title Includes Color",
+    "Mystery Book",
+    "Fantasy World",
+    "Over 300 Pages",
+    "Historical Fiction",
+    "Author's Debut Novel",
+    "Sequel to Another Book",
+    "Sports Theme",
+    "Book Adapted to Film",
+    "Set During Winter",
+    "Mythology Based",
+    "Sibling Rivalry",
+    "Translated from Another Language",
+    "Ghost Story",
+    "Puzzle Solving Plot",
+    "Road Trip Story",
+    "Time Travel Tale",
+    "New Release This Year"
+  ],
+  "model": "koboldcpp/Qwen4-35B-A3B",
+  "attempts": 1
+}

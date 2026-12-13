@@ -1,40 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Book Bingo Card Generator</title>
-  <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
-    crossorigin="anonymous"></script>
-  <script src="script.js"></script>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.ico">
+  <script src="horde.js" defer></script>
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
   <div class="header">
     <h1>Book Bingo Card Generator</h1>
-
-    <div class="disclaimer">
-      <p>⚠️ <b>Content Warning:</b>
-        <br />This generator provides only limited safety measures and may occasionally
-        produce offensive content.
-      </p>
-    </div>
-
-    <div id="loadingIndicator" style="display: none">
-      <p>Connecting to <a href="https://aihorde.net/" target="_blank" rel="noopener">AI Horde</a>, please wait...</p>
-      <div id="generationInfo"></div>
-      <div id="timeRemaining"></div>
-    </div>
+    <p class="intro">Create a reading challenge with community-powered AI. No paid subscription or personal GPU is needed.</p>
+    <div class="disclaimer"><p><b>Review before sharing:</b> The prompt requests family-friendly challenges, but generated content may still be inappropriate.</p></div>
+    <div class="controls"><button id="generate" type="button">Generate a bingo card</button><button id="cancel" type="button" hidden>Cancel</button></div>
+    <details><summary>Optional AI Horde key</summary><label for="api-key">Personal key for your AI Horde account</label><input id="api-key" type="password" autocomplete="off" spellcheck="false" placeholder="Leave blank for anonymous access"><p>Used only for this page session. It is sent to AI Horde with your requests. Leaving this blank uses the shared anonymous key, which has lower queue priority.</p></details>
+    <p id="generation-status" role="status" aria-live="polite">Generate a card to begin. Volunteer model availability and queue times vary.</p>
   </div>
-
-  <div id="bingo-grid" class="bingo-grid"></div>
-
-  <div id="footer" style="display:none;">
-    <p>
-      <a href="#" onclick="window.print();">Save or Print Card</a>
-      | Generated on <a href="https://aihorde.net/" target="_blank" rel="noopener">AI Horde</a>
-    </p>
+  <div id="bingo-grid" class="bingo-grid" aria-label="Book bingo card"></div>
+  <div id="footer" hidden>
+    <p><button id="print" type="button">Save or print card</button></p>
+    <p>Generated through <a href="https://aihorde.net/">AI Horde</a> · Model: <span id="model-name"></span></p>
   </div>
 </body>
-
 </html>
