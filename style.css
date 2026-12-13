@@ -74,3 +74,37 @@ a {
   text-align: center;
   margin-top: 20px;
 }
+/* Keep the original dark page and light card; let them fit smaller screens. */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px 16px; font-size: 16px; }
+.header, .disclaimer, #footer { width: 100%; max-width: 650px; }
+.header h1 { font-size: clamp(1.7rem,5vw,2.2rem); padding: 0; }
+.intro { text-align: center; line-height: 1.5; }
+.disclaimer { font-size: 14px; line-height: 1.5; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 20px 0; }
+button, input { font: inherit; padding: 10px 14px; border: 1px solid #999; border-radius: 4px; }
+button { cursor: pointer; color: #171717; background: #eee; }
+button:hover { background: #fff; }
+button:disabled { opacity: .6; cursor: default; }
+:focus-visible { outline: 3px solid #f3d47b; outline-offset: 3px; }
+::selection { background: #e9d68d; color: #171717; }
+details { font-size: 14px; line-height: 1.5; }
+summary { cursor: pointer; }
+details label { display: block; margin-top: 12px; }
+input { width: 100%; background: #242424; color: #eee; margin-top: 6px; }
+#generation-status { min-height: 3em; text-align: center; line-height: 1.5; }
+.bingo-grid { width: min(550px,100%); height: auto; aspect-ratio: 1; }
+.bingo-grid:empty { display: none; }
+.bingo-cell { width: auto; height: auto; min-width: 0; font-size: clamp(11px,2.8vw,14px); overflow-wrap: anywhere; }
+.readers-choice { background: #000; color: #fff; }
+#footer { font-size: 14px; overflow-wrap: anywhere; }
+[hidden] { display: none !important; }
+@media print {
+  body { color: #000; background: #fff; padding: 0; }
+  .intro, .disclaimer, .controls, details, #generation-status, #footer button { display: none; }
+  .header h1 { color: #000; }
+  .bingo-grid { width: 550px; max-width: 100%; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .bingo-cell { font-size: 14px; }
+  #footer { color: #000; }
+  #footer a { color: #000; }
+}
